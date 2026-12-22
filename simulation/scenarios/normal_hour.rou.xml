@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <!-- Valid 4-way straight and turning routes -->
+    <route id="n_s" edges="north_in south_out"/>
+    <route id="n_e" edges="north_in east_out"/>
+    <route id="n_w" edges="north_in west_out"/>
+
+    <route id="s_n" edges="south_in north_out"/>
+    <route id="s_e" edges="south_in east_out"/>
+    <route id="s_w" edges="south_in west_out"/>
+
+    <route id="e_w" edges="east_in west_out"/>
+    <route id="e_n" edges="east_in north_out"/>
+    <route id="e_s" edges="east_in south_out"/>
+
+    <route id="w_e" edges="west_in east_out"/>
+    <route id="w_n" edges="west_in north_out"/>
+    <route id="w_s" edges="west_in south_out"/>
+
+    <!-- Wave 1 (0-225s): Light balanced start (~480 veh/h) -->
+    <flow id="nh_w1_n_car"  type="car"           route="n_s" begin="0" end="225" vehsPerHour="48" departLane="best" departSpeed="max"/>
+    <flow id="nh_w1_n_moto" type="motorcycle"    route="n_w" begin="0" end="225" vehsPerHour="40" departLane="best" departSpeed="max"/>
+    <flow id="nh_w1_n_auto" type="auto_rickshaw" route="n_e" begin="0" end="225" vehsPerHour="20" departLane="best" departSpeed="max"/>
+    <flow id="nh_w1_n_bus"  type="bus"           route="n_s" begin="0" end="225" vehsPerHour="12" departLane="best" departSpeed="max"/>
+    <flow id="nh_w1_s_car"  type="car"           route="s_n" begin="0" end="225" vehsPerHour="48" departLane="best" departSpeed="max"/>
+    <flow id="nh_w1_s_moto" type="motorcycle"    route="s_e" begin="0" end="225" vehsPerHour="40" departLane="best" departSpeed="max"/>
+    <flow id="nh_w1_s_auto" type="auto_rickshaw" route="s_w" begin="0" end="225" vehsPerHour="20" departLane="best" departSpeed="max"/>
+    <flow id="nh_w1_s_trk"  type="truck"         route="s_n" begin="0" end="225" vehsPerHour="12" departLane="best" departSpeed="max"/>
+    <flow id="nh_w1_e_car"  type="car"           route="e_w" begin="0" end="225" vehsPerHour="48" departLane="best" departSpeed="max"/>
+    <flow id="nh_w1_e_moto" type="motorcycle"    route="e_n" begin="0" end="225" vehsPerHour="40" departLane="best" departSpeed="max"/>
+    <flow id="nh_w1_e_auto" type="auto_rickshaw" route="e_s" begin="0" end="225" vehsPerHour="20" departLane="best" departSpeed="max"/>
+    <flow id="nh_w1_e_bus"  type="bus"           route="e_w" begin="0" end="225" vehsPerHour="12" departLane="best" departSpeed="max"/>
+    <flow id="nh_w1_w_car"  type="car"           route="w_e" begin="0" end="225" vehsPerHour="48" departLane="best" departSpeed="max"/>
+    <flow id="nh_w1_w_moto" type="motorcycle"    route="w_s" begin="0" end="225" vehsPerHour="40" departLane="best" departSpeed="max"/>
+    <flow id="nh_w1_w_auto" type="auto_rickshaw" route="w_n" begin="0" end="225" vehsPerHour="20" departLane="best" departSpeed="max"/>
+    <flow id="nh_w1_w_trk"  type="truck"         route="w_e" begin="0" end="225" vehsPerHour="12" departLane="best" departSpeed="max"/>
+
+    <!-- Wave 2 (225-450s): Mid-day surge (~1200 veh/h, higher auto & bus share) -->
+    <flow id="nh_w2_n_car"  type="car"           route="n_s" begin="225" end="450" vehsPerHour="100" departLane="best" departSpeed="max"/>
+    <flow id="nh_w2_n_moto" type="motorcycle"    route="n_e" begin="225" end="450" vehsPerHour="90"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w2_n_auto" type="auto_rickshaw" route="n_s" begin="225" end="450" vehsPerHour="70"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w2_n_bus"  type="bus"           route="n_s" begin="225" end="450" vehsPerHour="24"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w2_n_trk"  type="truck"         route="n_w" begin="225" end="450" vehsPerHour="16"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w2_s_car"  type="car"           route="s_n" begin="225" end="450" vehsPerHour="100" departLane="best" departSpeed="max"/>
+    <flow id="nh_w2_s_moto" type="motorcycle"    route="s_w" begin="225" end="450" vehsPerHour="90"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w2_s_auto" type="auto_rickshaw" route="s_n" begin="225" end="450" vehsPerHour="70"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w2_s_bus"  type="bus"           route="s_n" begin="225" end="450" vehsPerHour="24"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w2_s_trk"  type="truck"         route="s_e" begin="225" end="450" vehsPerHour="16"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w2_e_car"  type="car"           route="e_w" begin="225" end="450" vehsPerHour="100" departLane="best" departSpeed="max"/>
+    <flow id="nh_w2_e_moto" type="motorcycle"    route="e_s" begin="225" end="450" vehsPerHour="90"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w2_e_auto" type="auto_rickshaw" route="e_w" begin="225" end="450" vehsPerHour="70"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w2_e_bus"  type="bus"           route="e_w" begin="225" end="450" vehsPerHour="24"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w2_e_trk"  type="truck"         route="e_n" begin="225" end="450" vehsPerHour="16"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w2_w_car"  type="car"           route="w_e" begin="225" end="450" vehsPerHour="100" departLane="best" departSpeed="max"/>
+    <flow id="nh_w2_w_moto" type="motorcycle"    route="w_n" begin="225" end="450" vehsPerHour="90"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w2_w_auto" type="auto_rickshaw" route="w_e" begin="225" end="450" vehsPerHour="70"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w2_w_bus"  type="bus"           route="w_e" begin="225" end="450" vehsPerHour="24"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w2_w_trk"  type="truck"         route="w_s" begin="225" end="450" vehsPerHour="16"  departLane="best" departSpeed="max"/>
+
+    <!-- Wave 3 (450-675s): Quiet lull (~400 veh/h) -->
+    <flow id="nh_w3_n_car"  type="car"           route="n_s" begin="450" end="675" vehsPerHour="40" departLane="best" departSpeed="max"/>
+    <flow id="nh_w3_n_moto" type="motorcycle"    route="n_s" begin="450" end="675" vehsPerHour="40" departLane="best" departSpeed="max"/>
+    <flow id="nh_w3_n_auto" type="auto_rickshaw" route="n_w" begin="450" end="675" vehsPerHour="20" departLane="best" departSpeed="max"/>
+    <flow id="nh_w3_s_car"  type="car"           route="s_n" begin="450" end="675" vehsPerHour="40" departLane="best" departSpeed="max"/>
+    <flow id="nh_w3_s_moto" type="motorcycle"    route="s_n" begin="450" end="675" vehsPerHour="40" departLane="best" departSpeed="max"/>
+    <flow id="nh_w3_s_auto" type="auto_rickshaw" route="s_e" begin="450" end="675" vehsPerHour="20" departLane="best" departSpeed="max"/>
+    <flow id="nh_w3_e_car"  type="car"           route="e_w" begin="450" end="675" vehsPerHour="40" departLane="best" departSpeed="max"/>
+    <flow id="nh_w3_e_moto" type="motorcycle"    route="e_w" begin="450" end="675" vehsPerHour="40" departLane="best" departSpeed="max"/>
+    <flow id="nh_w3_e_bus"  type="bus"           route="e_w" begin="450" end="675" vehsPerHour="20" departLane="best" departSpeed="max"/>
+    <flow id="nh_w3_w_car"  type="car"           route="w_e" begin="450" end="675" vehsPerHour="40" departLane="best" departSpeed="max"/>
+    <flow id="nh_w3_w_moto" type="motorcycle"    route="w_e" begin="450" end="675" vehsPerHour="40" departLane="best" departSpeed="max"/>
+    <flow id="nh_w3_w_trk"  type="truck"         route="w_e" begin="450" end="675" vehsPerHour="20" departLane="best" departSpeed="max"/>
+
+    <!-- Wave 4 (675-900s): E/W-dominant moderate pulse (~1080 veh/h) -->
+    <flow id="nh_w4_n_car"  type="car"           route="n_s" begin="675" end="900" vehsPerHour="70"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w4_n_moto" type="motorcycle"    route="n_e" begin="675" end="900" vehsPerHour="60"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w4_n_auto" type="auto_rickshaw" route="n_s" begin="675" end="900" vehsPerHour="40"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w4_s_car"  type="car"           route="s_n" begin="675" end="900" vehsPerHour="70"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w4_s_moto" type="motorcycle"    route="s_w" begin="675" end="900" vehsPerHour="60"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w4_s_auto" type="auto_rickshaw" route="s_n" begin="675" end="900" vehsPerHour="40"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w4_e_car"  type="car"           route="e_w" begin="675" end="900" vehsPerHour="130" departLane="best" departSpeed="max"/>
+    <flow id="nh_w4_e_moto" type="motorcycle"    route="e_w" begin="675" end="900" vehsPerHour="120" departLane="best" departSpeed="max"/>
+    <flow id="nh_w4_e_auto" type="auto_rickshaw" route="e_s" begin="675" end="900" vehsPerHour="80"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w4_e_bus"  type="bus"           route="e_w" begin="675" end="900" vehsPerHour="25"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w4_e_trk"  type="truck"         route="e_w" begin="675" end="900" vehsPerHour="15"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w4_w_car"  type="car"           route="w_e" begin="675" end="900" vehsPerHour="130" departLane="best" departSpeed="max"/>
+    <flow id="nh_w4_w_moto" type="motorcycle"    route="w_e" begin="675" end="900" vehsPerHour="120" departLane="best" departSpeed="max"/>
+    <flow id="nh_w4_w_auto" type="auto_rickshaw" route="w_n" begin="675" end="900" vehsPerHour="80"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w4_w_bus"  type="bus"           route="w_e" begin="675" end="900" vehsPerHour="25"  departLane="best" departSpeed="max"/>
+    <flow id="nh_w4_w_trk"  type="truck"         route="w_e" begin="675" end="900" vehsPerHour="15"  departLane="best" departSpeed="max"/>
+
+    <!-- Tail (900-3600s) for extended runs -->
+    <flow id="nh_tail_n_car"  type="car"           route="n_s" begin="900" end="3600" vehsPerHour="60" departLane="best" departSpeed="max"/>
+    <flow id="nh_tail_s_moto" type="motorcycle"    route="s_n" begin="900" end="3600" vehsPerHour="60" departLane="best" departSpeed="max"/>
+    <flow id="nh_tail_e_auto" type="auto_rickshaw" route="e_w" begin="900" end="3600" vehsPerHour="40" departLane="best" departSpeed="max"/>
+    <flow id="nh_tail_w_car"  type="car"           route="w_e" begin="900" end="3600" vehsPerHour="60" departLane="best" departSpeed="max"/>
+</routes>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <input>
+        <net-file value="../indian_junction.net.xml"/>
+        <route-files value="normal_hour.rou.xml"/>
+        <additional-files value="../indian_vtypes.add.xml,normal_tls.add.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+        <step-length value="1.0"/>
+    </time>
+</configuration>

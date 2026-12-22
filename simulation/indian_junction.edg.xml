@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges>
+    <!-- Incoming approaches (2 lanes each, 50 km/h = 13.89 m/s urban arterial limit) -->
+    <edge id="north_in" from="north" to="center" numLanes="2" speed="13.89" priority="2"/>
+    <edge id="south_in" from="south" to="center" numLanes="2" speed="13.89" priority="2"/>
+    <edge id="east_in"  from="east"  to="center" numLanes="2" speed="13.89" priority="2"/>
+    <edge id="west_in"  from="west"  to="center" numLanes="2" speed="13.89" priority="2"/>
+
+    <!-- Outgoing approaches (2 lanes each) -->
+    <edge id="north_out" from="center" to="north" numLanes="2" speed="13.89" priority="2"/>
+    <edge id="south_out" from="center" to="south" numLanes="2" speed="13.89" priority="2"/>
+    <edge id="east_out"  from="center" to="east"  numLanes="2" speed="13.89" priority="2"/>
+    <edge id="west_out"  from="center" to="west"  numLanes="2" speed="13.89" priority="2"/>
+</edges>

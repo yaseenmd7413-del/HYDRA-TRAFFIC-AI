@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<additional>
+    <!--
+        Simulated Indian urban mixed-traffic vehicle type assumptions.
+        NOTE: Dimensions, speeds, and acceleration values are configurable
+        simulation assumptions for Eclipse SUMO, NOT measured field data.
+    -->
+    <vType id="car" vClass="passenger"
+           length="4.2" width="1.75" minGap="2.0"
+           accel="2.6" decel="4.5" maxSpeed="13.89" sigma="0.5"
+           color="0.2,0.6,1.0" guiShape="passenger"/>
+
+    <vType id="motorcycle" vClass="motorcycle"
+           length="2.0" width="0.75" minGap="1.0"
+           accel="3.5" decel="5.0" maxSpeed="13.89" sigma="0.6"
+           color="1.0,0.85,0.1" guiShape="motorcycle"/>
+
+    <vType id="auto_rickshaw" vClass="passenger"
+           length="2.6" width="1.35" minGap="1.2"
+           accel="2.0" decel="4.0" maxSpeed="11.11" sigma="0.6"
+           color="0.1,0.85,0.3" guiShape="passenger/van"/>
+
+    <vType id="bus" vClass="bus"
+           length="10.5" width="2.5" minGap="2.5"
+           accel="1.2" decel="3.5" maxSpeed="11.11" sigma="0.4"
+           color="1.0,0.35,0.1" guiShape="bus"/>
+
+    <vType id="truck" vClass="truck"
+           length="8.5" width="2.4" minGap="2.5"
+           accel="1.1" decel="3.5" maxSpeed="10.56" sigma="0.4"
+           color="0.7,0.4,0.2" guiShape="truck"/>
+</additional>

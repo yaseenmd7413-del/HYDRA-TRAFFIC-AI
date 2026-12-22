@@ -1,0 +1,16 @@
+# Core Computer Vision & Object Detection
+ultralytics
+opencv-python
+
+# Data Processing & Scientific Computing
+numpy
+pandas
+matplotlib
+
+# Machine Learning & Traffic Prediction
+scikit-learn
+xgboost
+
+# Web API & Server
+fastapi
+uvicorn

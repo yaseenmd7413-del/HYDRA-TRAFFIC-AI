@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nodes>
+    <!-- Central 4-way signalized urban junction -->
+    <node id="center" x="0.0" y="0.0" type="traffic_light"/>
+
+    <!-- 250 m approach endpoints for North, South, East, West -->
+    <node id="north" x="0.0" y="250.0" type="priority"/>
+    <node id="south" x="0.0" y="-250.0" type="priority"/>
+    <node id="east"  x="250.0" y="0.0" type="priority"/>
+    <node id="west"  x="-250.0" y="0.0" type="priority"/>
+</nodes>
